@@ -31,6 +31,7 @@ It enables creating 2D retro games and prototypes with direct pixel-level access
 ---
 
 ## Building (Windows / PowerShell)
+P.S: This dotnet compiler doesn't distribute the runtime in the compiled applications, because all the PCs with Windows 10 and 11 haves pre-installed this dotnet runtime/compiler. So you don't need to worry about the licenses or the size of the application.
 
 No Visual Studio or NuGet packages required. Compile directly with the .NET Framework 4.x compiler included in Windows:
 
@@ -52,7 +53,6 @@ Then compile any game against the DLL (without needing `/unsafe`):
 ```powershell
 C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /optimize+ /target:winexe /r:OlcPGE3.dll /out:Game.exe Program.cs
 ```
-This dotnet compiler doesn't distribute the runtime in the compiled applications, because all the PCs with Windows 10 and 11 haves pre-installed this dotnet runtime/compiler. So you don't need to worry about the licenses or the size of the application.
 ---
 
 ## Basic Usage Example
