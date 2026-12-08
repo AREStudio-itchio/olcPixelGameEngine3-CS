@@ -36,21 +36,21 @@ No Visual Studio or NuGet packages required. Compile directly with the .NET Fram
 
 ### 1. Build into a single portable `.exe`
 ```powershell
-C:\Windows\Microsoft.NET\Framework64\v4.\(0.30319\csc.\)exe /unsafe /optimize+ /target:winexe /out:Game.exe *.cs
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /unsafe /optimize+ /target:winexe /out:Game.exe *.cs
 ```
 
 ### 2. Build with embedded resources (images packed inside the `.exe`)
 ```powershell
-C:\Windows\Microsoft.NET\Framework64\v4.\(0.30319\csc.\)exe /unsafe /optimize+ /resource:sprite.png /target:winexe /out:Game.exe *.cs
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /unsafe /optimize+ /resource:sprite.png /target:winexe /out:Game.exe *.cs
 ```
 
 ### 3. Build the engine as a standalone library (`OlcPGE3.dll`)
 ```powershell
-C:\Windows\Microsoft.NET\Framework64\v4.\(0.30319\csc.\)exe /unsafe /optimize+ /target:library /out:OlcPGE3.dll (Get-ChildItem *.cs -Exclude Program.cs)
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /unsafe /optimize+ /target:library /out:OlcPGE3.dll (Get-ChildItem *.cs -Exclude Program.cs)
 ```
 Then compile any game against the DLL (without needing `/unsafe`):
 ```powershell
-C:\Windows\Microsoft.NET\Framework64\v4.\(0.30319\csc.\)exe /optimize+ /target:winexe /r:OlcPGE3.dll /out:Game.exe Program.cs
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /optimize+ /target:winexe /r:OlcPGE3.dll /out:Game.exe Program.cs
 ```
 
 ---
