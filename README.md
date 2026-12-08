@@ -118,3 +118,4 @@ This project combines two permissive, compatible licenses that must be respected
    * This project is an independent recreation inspired by **olcPixelGameEngine** (`Copyright 2018-2026 OneLoneCoder.com`) and embeds its original monospace font bitmap table (`ClassicFont`), which is governed by the **OLC-3** license terms:
      * **Non-misrepresentation:** This repository is an unofficial C# port and must not be represented as the official C++ project by OneLoneCoder.
      * **OLC-3 License:** Keep the OLC-3 license in all the distributed apps or libraries, but not the port's, which license is the BSL-1.0 (Boost Software License), an exception for binary form.
+     * **Port License:** The port license will be mantained only in source distributions, not in binary form.
